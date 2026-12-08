@@ -68,7 +68,6 @@ proxy-groups:
     type: url-test
     use:
       - liangxin
-      - chuixue
     icon: "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Auto.png"
     proxies:
       - "🇩🇪Ciallo 9929 PL"
