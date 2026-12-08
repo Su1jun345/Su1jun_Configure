@@ -24,18 +24,8 @@ external-controller-cors:
 proxy-providers:
   liangxin:
     type: http
-    url: "https://liangxin.xyz/api/v1/liangxin?OwO=7872c358bf3c0f16e26b8aca1fb2c5d3"
-    path: ./providers/liangxin.yaml
-    interval: 3600
-    health-check:
-      enable: true
-      url: "https://www.gstatic.com/generate_204"
-      interval: 6
-      
-  chuixue:
-    type: http
     url: "https://xn--9kqs1lo79d.cc/api/v1/chuixue?token=e9bae5e6ab1277dde94c46f7be5ea93e"
-    path: ./providers/chuixue.yaml
+    path: ./providers/liangxin.yaml
     interval: 3600
     health-check:
       enable: true
@@ -43,38 +33,21 @@ proxy-providers:
       interval: 6
 
 proxies:
-  - name: "🇯🇵 JP Softbank PL"
+  - name: "🇩🇪Ciallo 9929 PL"
     type: vless
-    server: 45.192.200.175
-    port: 29298
-    uuid: 54c0b540-8419-4f7c-9d93-5223e44d4cca
+    server: 62.84.174.234
+    port: 30983
+    uuid: af71e230-16e2-4c3f-8166-9725d4f26dae
     network: tcp
     tls: true
     udp: true
-    servername: store.apple.com
+    servername: www.kit.edu
     client-fingerprint: chrome
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: "E3Ru0NMp0mkB6c8tDSWtCezKmzJAFUtREDSzh6B3UF4"
-      short-id: "eb51374d"
+      public-key: "mBlGozUVpPPm5EyHjGjuBlyljL4jdgZDb56poQ24zUw"
+      short-id: "9351c2d2641dcd94"
       
-  - name: "🇺🇸 US CloneCloud PL"
-    type: vless
-    server: 117.55.237.59
-    port: 31263
-    uuid: 26b770e6-1fdf-4005-9e9b-48371f0694d7
-    network: tcp
-    tls: true
-    udp: true
-    servername: s0.awsstatic.com
-    client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    packet-encoding: xudp
-    skip-cert-verify: false
-    reality-opts:
-      public-key: "-TFH6_srMZ33ek_hf_1qAw1ZRu_C7oDoV1VYkMMIMjY"
-      short-id: "e914d833"
-
 proxy-groups:
   - name: "节点选择"
     type: select
@@ -87,8 +60,7 @@ proxy-groups:
       - "台湾"
       - "韩国"
       - "德国"
-      - "🇯🇵 JP Softbank PL"
-      - "🇺🇸 US CloneCloud PL"
+      - "🇩🇪Ciallo 9929 PL"
       - "自动选择"
       - DIRECT
 
@@ -99,8 +71,7 @@ proxy-groups:
       - chuixue
     icon: "https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Auto.png"
     proxies:
-      - "🇯🇵 JP Softbank PL"
-      - "🇺🇸 US CloneCloud PL"
+      - "🇩🇪Ciallo 9929 PL"
     url: "https://www.gstatic.com/generate_204"
     interval: 6
     tolerance: 100
@@ -260,7 +231,6 @@ proxy-groups:
     filter: "(?i)(JP|Japan|日本)"
     proxies:
       - "自动选择"
-      - "🇯🇵 JP Softbank PL"
  
   - name: "美国"
     type: select
@@ -271,8 +241,7 @@ proxy-groups:
     filter: "(?i)(US|United States|美国|美)"
     proxies:
       - "自动选择"
-      - "🇺🇸 US CloneCloud PL"
-      
+
   - name: "新加坡"
     type: select
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Singapore.png"
@@ -312,6 +281,7 @@ proxy-groups:
     filter: "(?i)(KR|Germany|德国|德)"
     proxies:
       - "自动选择"
+      - "🇩🇪Ciallo 9929 PL"
   
   - name: "全球直连"
     type: select
@@ -551,6 +521,7 @@ rules:
   - DOMAIN-KEYWORD,torrent,漏网之鱼
   - DOMAIN-SUFFIX,999329.xyz,DIRECT
   - DOMAIN-SUFFIX,222329.xyz,DIRECT
+  - DOMAIN-SUFFIX,qbdp.cc,DIRECT
   - DOMAIN-SUFFIX,gy.aytplus.top,DIRECT
   - DOMAIN-SUFFIX,yx.emby-cu.ccwu.cc,DIRECT
   - DOMAIN-SUFFIX,biliblili.uk,美国
