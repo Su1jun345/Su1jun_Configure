@@ -216,7 +216,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Hongkong.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(HK|Hong Kong|香港|港)"
     proxies:
       - "自动选择"
@@ -226,7 +225,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Japan.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(JP|Japan|日本)"
     proxies:
       - "自动选择"
@@ -236,7 +234,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/America.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(US|United States|美国|美)"
     proxies:
       - "自动选择"
@@ -246,7 +243,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Singapore.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(SG|Singapore|新加坡|狮城)"
     proxies:
       - "自动选择"
@@ -256,7 +252,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Taiwan_China.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(TW|Taiwan|台湾)"
     proxies:
       - "自动选择"
@@ -266,7 +261,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Korea.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(KR|Korea|韩国|韩)"
     proxies:
       - "自动选择"
@@ -276,7 +270,6 @@ proxy-groups:
     icon: "https://pub-8feead0908f649a8b94397f152fb9cba.r2.dev/Deutschland.png"
     use:
       - liangxin
-      - chuixue
     filter: "(?i)(KR|Germany|德国|德)"
     proxies:
       - "自动选择"
